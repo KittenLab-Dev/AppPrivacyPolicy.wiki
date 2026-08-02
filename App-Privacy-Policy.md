@@ -48,7 +48,7 @@ Where consent is required (see the section below), these statistics are sent onl
 
 **Consent for Users in the EEA, the UK, and Switzerland**
 
-If you are located in the European Economic Area, the United Kingdom, or Switzerland, you will be shown a consent message (provided by Google's User Messaging Platform) before ads are served or gameplay statistics are collected, in accordance with the GDPR and Google's EU User Consent Policy. The legal basis for both advertising and analytics is your consent. You can choose whether to consent to the use of your data; if you do not consent, you may be shown non-personalized or limited ads instead, and no gameplay statistics will be sent. You may change or withdraw your consent at any time via the "Manage ad consent" option in the in-app settings.
+If you are located in the European Economic Area, the United Kingdom, or Switzerland, you will be shown a consent message (provided by Google's User Messaging Platform) before ads are served or gameplay statistics are collected, in accordance with the GDPR and Google's EU User Consent Policy. The legal basis for both advertising and analytics is your consent. You can choose whether to consent to the use of your data; if you do not consent, you may be shown non-personalized or limited ads instead, and no gameplay statistics will be sent. You may change or withdraw your consent at any time via the "Privacy settings" option in the in-app settings.
 
 **App Tracking Transparency (iOS)**
 
