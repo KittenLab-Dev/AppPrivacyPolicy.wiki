@@ -8,14 +8,15 @@ If you choose to use my Service, then you agree to the collection and use of inf
 
 **Information Collection and Use**
 
-My apps themselves do not collect, store, or transmit any personally identifiable information. Data created while playing (such as game progress, records, and settings) is stored locally on your device only and is never sent to me.
+My apps do not collect, store, or transmit any personally identifiable information such as your name, email address, or phone number. Data created while playing (such as game progress, records, and settings) is stored locally on your device. Some gameplay statistics are also sent to an analytics service to help me improve game balance, as described in the "Analytics" section below.
 
-However, the apps use third-party services that may collect information used to identify you.
+The apps also use third-party services that may collect information used to identify you.
 
 Link to the privacy policy of third-party service providers used by the apps
 
 *   [Google Play Services](https://www.google.com/policies/privacy/)
 *   [Google AdMob](https://support.google.com/admob/answer/6128543)
+*   [PostHog](https://posthog.com/privacy)
 
 **Advertising**
 
@@ -28,9 +29,26 @@ My apps display advertisements served by Google AdMob (Google Mobile Ads SDK). T
 
 You can learn more about how Google uses this information at [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
 
+**Analytics**
+
+To understand how difficult each stage is and to improve game balance, my games send anonymous gameplay statistics to [PostHog](https://posthog.com/privacy), an analytics service. The information sent is limited to:
+
+*   Gameplay results (stage name, difficulty level, stage variation, whether the stage was cleared, how long it took, and whether a bonus objective was met)
+*   A randomly generated identifier stored on your device, used only to group your own play sessions together
+*   Platform (Android, iOS, Windows, macOS, or Linux) and app version
+*   The date and time of each play session
+
+This information contains no name, email address, phone number, precise location, or advertising identifier, and it is not used for advertising or shared with advertisers.
+
+The randomly generated identifier is created by the app itself and is not linked to your device's advertising identifier or to any account. It is removed when you uninstall the app, and a new one is created if you reinstall.
+
+PostHog processes this information on servers located in the **United States**, which means your information is transferred outside your country of residence. PostHog acts as a data processor on my behalf and is not permitted to use the information for its own purposes. Analytics data is retained for up to one year and then deleted.
+
+Where consent is required (see the section below), these statistics are sent only after you have given consent.
+
 **Consent for Users in the EEA, the UK, and Switzerland**
 
-If you are located in the European Economic Area, the United Kingdom, or Switzerland, you will be shown a consent message (provided by Google's User Messaging Platform) before ads are served, in accordance with the GDPR and Google's EU User Consent Policy. You can choose whether to consent to the use of your data for personalized advertising; if you do not consent, you may be shown non-personalized or limited ads instead. You may change or withdraw your consent at any time via the "Manage ad consent" option in the in-app settings.
+If you are located in the European Economic Area, the United Kingdom, or Switzerland, you will be shown a consent message (provided by Google's User Messaging Platform) before ads are served or gameplay statistics are collected, in accordance with the GDPR and Google's EU User Consent Policy. The legal basis for both advertising and analytics is your consent. You can choose whether to consent to the use of your data; if you do not consent, you may be shown non-personalized or limited ads instead, and no gameplay statistics will be sent. You may change or withdraw your consent at any time via the "Manage ad consent" option in the in-app settings.
 
 **App Tracking Transparency (iOS)**
 
@@ -73,7 +91,7 @@ These Services do not address anyone under the age of 13. I do not knowingly col
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2026-07-23
+This policy is effective as of 2026-08-02
 
 **Contact Us**
 
