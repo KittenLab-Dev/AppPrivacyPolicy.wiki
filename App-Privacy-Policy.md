@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-Cluster Pleiades built its apps and games (including KittenRush) as free apps. These SERVICES are provided by Cluster Pleiades at no cost and are intended for use as is.
+KittenLab builds apps and games (including KittenRush) for mobile and desktop platforms. On mobile, these SERVICES are provided free of charge and supported by advertising. On desktop platforms (such as Steam), they may be offered as paid products without advertising. All of them are intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
@@ -14,13 +14,13 @@ The apps also use third-party services that may collect information used to iden
 
 Link to the privacy policy of third-party service providers used by the apps
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [Google AdMob](https://support.google.com/admob/answer/6128543)
-*   [PostHog](https://posthog.com/privacy)
+*   [Google Play Services](https://www.google.com/policies/privacy/) (mobile only)
+*   [Google AdMob](https://support.google.com/admob/answer/6128543) (mobile only)
+*   [PostHog](https://posthog.com/privacy) (all platforms)
 
 **Advertising**
 
-My apps display advertisements served by Google AdMob (Google Mobile Ads SDK). To serve and measure ads, Google and its [advertising partners](https://support.google.com/admob/answer/9012903) may collect and process information such as:
+My mobile apps (Android and iOS) display advertisements served by Google AdMob (Google Mobile Ads SDK). **Desktop versions do not contain advertising**, so this section does not apply to them. To serve and measure ads, Google and its [advertising partners](https://support.google.com/admob/answer/9012903) may collect and process information such as:
 
 *   Device advertising identifiers (Android Advertising ID / Apple IDFA)
 *   IP address (which may be used to estimate your general location)
@@ -48,7 +48,7 @@ Where consent is required (see the section below), these statistics are sent onl
 
 **Consent for Users in the EEA, the UK, and Switzerland**
 
-If you are located in the European Economic Area, the United Kingdom, or Switzerland, you will be shown a consent message (provided by Google's User Messaging Platform) before ads are served or gameplay statistics are collected, in accordance with the GDPR and Google's EU User Consent Policy. The legal basis for both advertising and analytics is your consent. You can choose whether to consent to the use of your data; if you do not consent, you may be shown non-personalized or limited ads instead, and no gameplay statistics will be sent. You may change or withdraw your consent at any time via the "Privacy settings" option in the in-app settings.
+If you are located in the European Economic Area, the United Kingdom, or Switzerland, you will be shown a consent message (provided by Google's User Messaging Platform) before ads are served or gameplay statistics are collected. On desktop platforms, where no advertising is present, this consent applies to gameplay statistics only. This is done in accordance with the GDPR and Google's EU User Consent Policy. The legal basis for both advertising and analytics is your consent. You can choose whether to consent to the use of your data; if you do not consent, you may be shown non-personalized or limited ads instead, and no gameplay statistics will be sent. You may change or withdraw your consent at any time via the "Privacy settings" option in the in-app settings.
 
 **App Tracking Transparency (iOS)**
 
@@ -56,7 +56,7 @@ On iOS, in regions where it applies, the app may ask for permission to track you
 
 **Log Data**
 
-I want to inform you that whenever you use my Service, in a case of an error in the app, third-party services may collect data and information on your phone called Log Data. This Log Data may include information such as your device Internet Protocol ("IP") address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+I want to inform you that whenever you use my Service, in a case of an error in the app, third-party services may collect data and information on your device called Log Data. This Log Data may include information such as your device Internet Protocol ("IP") address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
 
 **Cookies**
 
@@ -91,7 +91,7 @@ These Services do not address anyone under the age of 13. I do not knowingly col
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2026-08-02
+This policy is effective as of 2026-08-06
 
 **Contact Us**
 
