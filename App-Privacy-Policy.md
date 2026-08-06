@@ -42,7 +42,7 @@ This information contains no name, email address, phone number, precise location
 
 The randomly generated identifier is created by the app itself and is not linked to your device's advertising identifier or to any account. It is removed when you uninstall the app, and a new one is created if you reinstall.
 
-PostHog processes this information on servers located in the **United States**, which means your information is transferred outside your country of residence. PostHog acts as a data processor on my behalf and is not permitted to use the information for its own purposes. Analytics data is retained for up to one year and then deleted.
+PostHog processes this information on servers located in the **United States**, which means your information is transferred outside your country of residence. PostHog acts as a data processor on my behalf under a data processing agreement and is not permitted to use the information for its own purposes. Analytics data is retained for up to one year and then deleted.
 
 Where consent is required (see the section below), these statistics are sent only after you have given consent.
 
