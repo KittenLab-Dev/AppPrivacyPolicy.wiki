@@ -87,6 +87,10 @@ This Service may contain links to other sites. If you click on a third-party lin
 
 These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.
 
+**Data Deletion Requests**
+
+You may request deletion of the data associated with your app installation at any time by contacting me at Pleione.P.Cluster@gmail.com. Because the analytics identifier is randomly generated and not linked to your name or account, please include the request from the device in question or describe your approximate usage period so the relevant records can be located. Upon a verified request, the associated analytics records will be deleted. Data collected by advertising partners can be managed through the consent and tracking controls described above, and you may also request its deletion via the same contact.
+
 **Changes to This Privacy Policy**
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
