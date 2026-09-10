@@ -33,7 +33,7 @@ You can learn more about how Google uses this information at [How Google uses in
 
 To understand how difficult each stage is and to improve game balance, my games send anonymous gameplay statistics to [PostHog](https://posthog.com/privacy), an analytics service. The information sent is limited to:
 
-*   Gameplay results (stage name, difficulty level, stage variation, whether the stage was cleared, how long it took, and whether a bonus objective was met)
+*   Gameplay results (game mode, stage name, difficulty level, stage variation, whether the stage was cleared, how long it took, and whether a bonus objective was met)
 *   A randomly generated identifier stored on your device, used only to group your own play sessions together
 *   Platform (Android, iOS, Windows, macOS, or Linux) and app version
 *   The date and time of each play session
@@ -95,7 +95,7 @@ You may request deletion of the data associated with your app installation at an
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2026-08-06
+This policy is effective as of 2026-09-11
 
 **Contact Us**
 
