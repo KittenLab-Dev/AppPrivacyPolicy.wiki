@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-KittenLab builds apps and games (including KittenRush) for mobile and desktop platforms. On mobile, these SERVICES are provided free of charge and supported by advertising. On desktop platforms (such as Steam), they may be offered as paid products without advertising. All of them are intended for use as is.
+KittenLab builds apps and games (including KittenRush) for mobile, desktop, and web platforms. On mobile, these SERVICES are provided free of charge and supported by advertising. On desktop platforms (such as Steam), they may be offered as paid products without advertising. Web versions run in a browser or in a host app's web view (such as Apps in Toss and itch.io); the Apps in Toss version is free and supported by advertising, while the itch.io version is a free demo without advertising. All of them are intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
@@ -8,7 +8,7 @@ If you choose to use my Service, then you agree to the collection and use of inf
 
 **Information Collection and Use**
 
-My apps do not collect, store, or transmit any personally identifiable information such as your name, email address, or phone number. Data created while playing (such as game progress, records, and settings) is stored locally on your device. Some gameplay statistics are also sent to an analytics service to help me improve game balance, as described in the "Analytics" section below.
+My apps do not collect, store, or transmit any personally identifiable information such as your name, email address, or phone number. Data created while playing (such as game progress, records, and settings) is stored locally on your device. In web versions it is kept in the storage provided by the host app or your browser, and it is removed when you delete the host app or clear your browser data. Some gameplay statistics are also sent to an analytics service to help me improve game balance, as described in the "Analytics" section below.
 
 The apps also use third-party services that may collect information used to identify you.
 
@@ -17,10 +17,11 @@ Link to the privacy policy of third-party service providers used by the apps
 *   [Google Play Services](https://www.google.com/policies/privacy/) (mobile only)
 *   [Google AdMob](https://support.google.com/admob/answer/6128543) (mobile only)
 *   [PostHog](https://posthog.com/privacy) (all platforms)
+*   [Apps in Toss / Viva Republica](https://www.toss.im/privacy-policy) (Apps in Toss version only)
 
 **Advertising**
 
-My mobile apps (Android and iOS) display advertisements served by Google AdMob (Google Mobile Ads SDK). **Desktop versions do not contain advertising**, so this section does not apply to them. To serve and measure ads, Google and its [advertising partners](https://support.google.com/admob/answer/9012903) may collect and process information such as:
+My mobile apps (Android and iOS) display advertisements served by Google AdMob (Google Mobile Ads SDK). **Desktop versions and the itch.io demo do not contain advertising**, so this section does not apply to them. To serve and measure ads, Google and its [advertising partners](https://support.google.com/admob/answer/9012903) may collect and process information such as:
 
 *   Device advertising identifiers (Android Advertising ID / Apple IDFA)
 *   IP address (which may be used to estimate your general location)
@@ -29,13 +30,15 @@ My mobile apps (Android and iOS) display advertisements served by Google AdMob (
 
 You can learn more about how Google uses this information at [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
 
+The Apps in Toss version does not use Google AdMob. Its advertisements are served through the Apps in Toss platform's own advertising SDK, and the information collected for them is processed by Viva Republica (the operator of Toss) and its advertising partners under [Toss's privacy policy](https://www.toss.im/privacy-policy).
+
 **Analytics**
 
 To understand how difficult each stage is and to improve game balance, my games send anonymous gameplay statistics to [PostHog](https://posthog.com/privacy), an analytics service. The information sent is limited to:
 
-*   Gameplay results (game mode, stage name, difficulty level, stage variation, whether the stage was cleared, how long it took, and whether a bonus objective was met)
+*   Gameplay results (stage name, difficulty level, stage variation, whether the stage was cleared, how long it took, and whether a bonus objective was met)
 *   A randomly generated identifier stored on your device, used only to group your own play sessions together
-*   Platform (Android, iOS, Windows, macOS, or Linux) and app version
+*   Platform (Android, iOS, Windows, macOS, Linux, Apps in Toss, or itch.io) and app version
 *   The date and time of each play session
 
 This information contains no name, email address, phone number, precise location, or advertising identifier, and it is not used for advertising or shared with advertisers.
@@ -44,11 +47,13 @@ The randomly generated identifier is created by the app itself and is not linked
 
 PostHog processes this information on servers located in the **United States**, which means your information is transferred outside your country of residence. PostHog acts as a data processor on my behalf under a data processing agreement and is not permitted to use the information for its own purposes. Analytics data is retained for up to one year and then deleted.
 
+If the app stops unexpectedly, a crash report is also sent to PostHog so that I can fix the problem. A crash report contains the error type, the error message, and the list of code locations involved, together with the platform and app version. It is written to your device first and sent the next time you open the app. It contains no personal information and no contents of your device.
+
 Where consent is required (see the section below), these statistics are sent only after you have given consent.
 
 **Consent for Users in the EEA, the UK, and Switzerland**
 
-If you are located in the European Economic Area, the United Kingdom, or Switzerland, you will be shown a consent message (provided by Google's User Messaging Platform) on mobile before ads are served or gameplay statistics are collected, in accordance with the GDPR and Google's EU User Consent Policy. On desktop platforms, where no consent mechanism is available, gameplay statistics are simply not collected from users in these regions. The legal basis for both advertising and analytics is your consent. You can choose whether to consent to the use of your data; if you do not consent, you may be shown non-personalized or limited ads instead, and no gameplay statistics will be sent. You may change or withdraw your consent at any time via the "Privacy settings" option in the in-app settings.
+If you are located in the European Economic Area, the United Kingdom, or Switzerland, you will be shown a consent message (provided by Google's User Messaging Platform) on mobile before ads are served or gameplay statistics are collected, in accordance with the GDPR and Google's EU User Consent Policy. On desktop platforms and the itch.io demo, where no consent mechanism is available, gameplay statistics are simply not collected from users in these regions. The Apps in Toss version is available only to Toss account holders in South Korea and is therefore outside the scope of this section. The legal basis for both advertising and analytics is your consent. You can choose whether to consent to the use of your data; if you do not consent, you may be shown non-personalized or limited ads instead, and no gameplay statistics will be sent. You may change or withdraw your consent at any time via the "Privacy settings" option in the in-app settings.
 
 **App Tracking Transparency (iOS)**
 
@@ -95,7 +100,7 @@ You may request deletion of the data associated with your app installation at an
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2026-09-11
+This policy is effective as of 2026-09-19
 
 **Contact Us**
 
