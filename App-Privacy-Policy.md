@@ -37,7 +37,7 @@ The Apps in Toss version does not use Google AdMob. Its advertisements are serve
 To understand how difficult each stage is and to improve game balance, my games send anonymous gameplay statistics to [PostHog](https://posthog.com/privacy), an analytics service. The information sent is limited to:
 
 *   Gameplay results (stage name, difficulty level, stage variation, whether the stage was cleared, how long it took, and whether a bonus objective was met)
-*   A randomly generated identifier stored on your device, used only to group your own play sessions together
+*   A randomly generated identifier stored on your device, used only to group your own play sessions together (only when you have consented or consent is not required, see below)
 *   Platform (Android, iOS, Windows, macOS, Linux, Apps in Toss, or itch.io) and app version
 *   The date and time of each play session
 
@@ -45,15 +45,15 @@ This information contains no name, email address, phone number, precise location
 
 The randomly generated identifier is created by the app itself and is not linked to your device's advertising identifier or to any account. It is removed when you uninstall the app, and a new one is created if you reinstall.
 
+If you have not consented where consent is required (see the section below), no identifier is created or stored on your device. Instead, the same gameplay statistics are sent without an identifier, and PostHog counts the number of daily users with a privacy-preserving hash computed on its servers from your IP address, a generic app description (app version and platform), and a salt that changes every day. Your IP address and the app description are discarded after the hash is computed and are not stored. Because the salt changes daily, this hash cannot be used to recognize you on a different day or to link your play sessions over time.
+
 PostHog processes this information on servers located in the **United States**, which means your information is transferred outside your country of residence. PostHog acts as a data processor on my behalf under a data processing agreement and is not permitted to use the information for its own purposes. Analytics data is retained for up to one year and then deleted.
 
-If the app stops unexpectedly, a crash report is also sent to PostHog so that I can fix the problem. A crash report contains the error type, the error message, and the list of code locations involved, together with the platform and app version. It is written to your device first and sent the next time you open the app. It contains no personal information and no contents of your device.
-
-Where consent is required (see the section below), these statistics are sent only after you have given consent.
+If the app stops unexpectedly, a crash report is also sent to PostHog so that I can fix the problem. A crash report contains the error type, the error message, and the list of code locations involved, together with the platform and app version. It is written to your device first and sent the next time you open the app. It contains no personal information and no contents of your device. If you have not consented where consent is required, it is sent without the identifier described above.
 
 **Consent for Users in the EEA, the UK, and Switzerland**
 
-If you are located in the European Economic Area, the United Kingdom, or Switzerland, you will be shown a consent message (provided by Google's User Messaging Platform) on mobile before ads are served or gameplay statistics are collected, in accordance with the GDPR and Google's EU User Consent Policy. On desktop platforms and the itch.io demo, where no consent mechanism is available, gameplay statistics are simply not collected from users in these regions. The Apps in Toss version is available only to Toss account holders in South Korea and is therefore outside the scope of this section. The legal basis for both advertising and analytics is your consent. You can choose whether to consent to the use of your data; if you do not consent, you may be shown non-personalized or limited ads instead, and no gameplay statistics will be sent. You may change or withdraw your consent at any time via the "Privacy settings" option in the in-app settings.
+If you are located in the European Economic Area, the United Kingdom, or Switzerland, you will be shown a consent message (provided by Google's User Messaging Platform) on mobile before ads are served or gameplay statistics are collected, in accordance with the GDPR and Google's EU User Consent Policy. On desktop platforms and the itch.io demo, where no consent mechanism is available, no identifier is created for users in these regions, and gameplay statistics are sent only in the identifier-free form described in the "Analytics" section. The Apps in Toss version is available only to Toss account holders in South Korea and is therefore outside the scope of this section. The legal basis for advertising and for analytics using the identifier stored on your device is your consent. The legal basis for identifier-free analytics is my legitimate interest in understanding how many people play and in improving game balance; it involves no storage of or access to information on your device, and the hash cannot identify you or follow you across days. You can choose whether to consent to the use of your data; if you do not consent, you may be shown non-personalized or limited ads instead, and gameplay statistics will be sent only in the identifier-free form. You may object to identifier-free analytics by contacting me at the address below. You may change or withdraw your consent at any time via the "Privacy settings" option in the in-app settings.
 
 **App Tracking Transparency (iOS)**
 
@@ -100,7 +100,7 @@ You may request deletion of the data associated with your app installation at an
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2026-09-19
+This policy is effective as of 2026-10-25
 
 **Contact Us**
 
