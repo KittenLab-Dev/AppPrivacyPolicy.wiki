@@ -36,7 +36,7 @@ The Apps in Toss version does not use Google AdMob. Its advertisements are serve
 
 To understand how difficult each stage is and to improve game balance, my games send anonymous gameplay statistics to [PostHog](https://posthog.com/privacy), an analytics service. The information sent is limited to:
 
-*   Gameplay results (stage name, difficulty level, stage variation, whether the stage was cleared, how long it took, and whether a bonus objective was met)
+*   Gameplay results (game mode, stage name, difficulty level, stage variation, whether the stage was cleared, how long it took, and whether a bonus objective was met)
 *   A randomly generated identifier stored on your device, used only to group your own play sessions together (only when you have consented or consent is not required, see below)
 *   Platform (Android, iOS, Windows, macOS, Linux, Apps in Toss, or itch.io) and app version
 *   The date and time of each play session
@@ -100,7 +100,7 @@ You may request deletion of the data associated with your app installation at an
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2026-10-25
+This policy is effective as of 2026-11-06
 
 **Contact Us**
 
