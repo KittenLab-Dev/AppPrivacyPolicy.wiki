@@ -8,7 +8,7 @@ If you choose to use my Service, then you agree to the collection and use of inf
 
 **Information Collection and Use**
 
-My apps do not collect, store, or transmit any personally identifiable information such as your name, email address, or phone number. Data created while playing (such as game progress, records, and settings) is stored locally on your device. In web versions it is kept in the storage provided by the host app or your browser, and it is removed when you delete the host app or clear your browser data. Some gameplay statistics are also sent to an analytics service to help me improve game balance, as described in the "Analytics" section below.
+My apps do not collect, store, or transmit any personally identifiable information such as your name, email address, or phone number. Data created while playing (such as game progress, records, and settings) is stored locally on your device. In web versions it is kept in the storage provided by the host app or your browser, and it is removed when you delete the host app or clear your browser data. Some gameplay statistics are also sent to an analytics service to help me improve game balance, as described in the "Analytics" section below. If you use a platform game service (Google Play Games, Apple Game Center, or Steam Cloud), your achievements and a copy of your game records are also stored by that service, as described in the "Game Services and Cloud Save" section below.
 
 The apps also use third-party services that may collect information used to identify you.
 
@@ -16,6 +16,9 @@ Link to the privacy policy of third-party service providers used by the apps
 
 *   [Google Play Services](https://www.google.com/policies/privacy/) (mobile only)
 *   [Google AdMob](https://support.google.com/admob/answer/6128543) (mobile only)
+*   [Google Play Games Services](https://policies.google.com/privacy) (Android only)
+*   [Apple Game Center and iCloud](https://www.apple.com/legal/privacy/) (iOS only)
+*   [Steam / Valve](https://store.steampowered.com/privacy_agreement/) (Steam version only)
 *   [PostHog](https://posthog.com/privacy) (all platforms)
 *   [Apps in Toss / Viva Republica](https://www.toss.im/privacy-policy) (Apps in Toss version only)
 
@@ -51,6 +54,20 @@ If you have not consented where consent is required (see the section below), no 
 PostHog processes this information on servers located in the **United States**, which means your information is transferred outside your country of residence. PostHog acts as a data processor on my behalf under a data processing agreement and is not permitted to use the information for its own purposes. Analytics data is retained for up to one year and then deleted.
 
 If the app stops unexpectedly, a crash report is also sent to PostHog so that I can fix the problem. A crash report contains the error type, the error message, and the list of code locations involved, together with the platform and app version. It is written to your device first and sent the next time you open the app. It contains no personal information and no contents of your device. If you have not consented where consent is required, it is sent without the identifier described above.
+
+**Game Services and Cloud Save**
+
+On some platforms, my games connect to the platform's game service so that you can earn achievements and keep your game records across devices. These services are operated by Google, Apple, and Valve under their own privacy policies listed above, and the data is stored in your account with that service.
+
+*   **Google Play Games (Android):** If you sign in with a Google Play Games profile, the app receives your Play Games player identity (player ID, gamer tag, and avatar, managed by Google), reports the achievements you unlock, and saves a copy of your game records as a Play Games saved game. The Play Games software may also collect diagnostics and usage data for Google.
+*   **Apple Game Center and iCloud (iOS):** If you are signed in to Game Center, the app reports the achievements you unlock and saves a copy of your game records as a Game Center saved game, which is stored in your iCloud account.
+*   **Steam Cloud (Steam version):** Steam Cloud stores a copy of your game progress (unlocked content and in-game trophies) and your game records file in your Steam account.
+
+The game records copy contains, for each game you played: when it started, how long it lasted, how many stages were cleared, how many bonus objectives were met, how many times you retried, the last stage reached, the difficulty level, the game mode, and the app version. It contains no name, email address, or contact information.
+
+Signing in to Google Play Games or Game Center is optional, and the games work without it. The player identity is used only to connect your achievements and saved game. It is not sent to the analytics service described above, and I do not have access to your achievements or saved game outside the app.
+
+You can remove this data through the service itself: delete your Play Games profile or this game's data in your Google Play Games settings, reset your Game Center data or delete the saved data in your iCloud storage settings, or delete the game's Steam Cloud data in Steam. If you keep using the app afterward, it may upload the game records still stored on your device again.
 
 **Consent for Users in the EEA, the UK, and Switzerland**
 
@@ -95,13 +112,13 @@ These Services do not address anyone under the age of 13. I do not knowingly col
 
 **Data Deletion Requests**
 
-You may request deletion of the data associated with your app installation at any time by contacting me at Pleione.P.Cluster@gmail.com. Because the analytics identifier is randomly generated and not linked to your name or account, please include the request from the device in question or describe your approximate usage period so the relevant records can be located. Upon a verified request, the associated analytics records will be deleted. Data collected by advertising partners can be managed through the consent and tracking controls described above, and you may also request its deletion via the same contact.
+You may request deletion of the data associated with your app installation at any time by contacting me at Pleione.P.Cluster@gmail.com. Because the analytics identifier is randomly generated and not linked to your name or account, please include the request from the device in question or describe your approximate usage period so the relevant records can be located. Upon a verified request, the associated analytics records will be deleted. Data collected by advertising partners can be managed through the consent and tracking controls described above, and you may also request its deletion via the same contact. Achievements and saved game data held by Google Play Games, Apple Game Center and iCloud, or Steam Cloud can be deleted directly through those services, as described in the "Game Services and Cloud Save" section.
 
 **Changes to This Privacy Policy**
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2026-11-06
+This policy is effective as of 2026-11-17
 
 **Contact Us**
 
